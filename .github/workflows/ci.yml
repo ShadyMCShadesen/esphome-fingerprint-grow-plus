@@ -42,6 +42,7 @@ jobs:
           path: |
             tests/e2e/.out/*.log
             tests/e2e/.out/*.state.json
+          retention-days: 1
 
   compile:
     name: Compile ${{ matrix.example }}
